@@ -12,6 +12,7 @@
     "@ai-sdk/openai": "^3.0.63",
     "@libsql/client": "^0.17.3",
     "@radix-ui/react-slot": "^1.2.4",
+    "@vercel/speed-insights": "^2.0.0",
     "ai": "^6.0.177",
     "bcryptjs": "^3.0.3",
     "clsx": "^2.1.1",
